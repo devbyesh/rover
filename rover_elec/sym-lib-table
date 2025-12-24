@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "gyro")(type "KiCad")(uri "${KIPRJMOD}/gyro.kicad_sym")(options "")(descr ""))
+)
